@@ -9,16 +9,35 @@
 </head>
 
 <body>
-    <header>
-        <img src="./img/Logo.png" alt="Logo">
-        <span>Toboolist</span>
-
-
+    <header class="header">
+        <img class="header-img" src="./img/Logo.png" alt="Logo">
+        <span class="header-title">Toboolist</span>
     </header>
 
 
 
     <main class="container">
+        <div class="actions">
+            <button class="btn action-add-task"></button>
+            <button class="btn action-add-section"></button>
+        </div>
+
+        <div>
+            <ul class="tasks-sections">
+                <li class="task-section">
+                    <strong>
+                        <span class="arrow-down"></span>
+                        New Task
+                    </strong>
+                    <ul class="task-list">
+                        <li class="task-item">
+
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
         <section>
             <button class="task">Add task</button>
             <button class="add-section">Add Section</button>
@@ -26,15 +45,19 @@
 
         <section>
             <ul>
-                <li>New Task</li>
+                <li>&#9660;<b>New Task</b></li>
                 <ul>
                     <li>
                         <div class="spunta-verde">
                             <span class="spunta">&#10003</span>
-                        </div>Quarterly Newsletter
+                        </div>
+                        <div>
+                            Quarterly Newsletter<span class="quadrati bg-blue">Editorial</span>
+                        </div>
+
                     </li>
                 </ul>
-                <li>Today</li>
+                <li>&#9660;<b>Today</b></li>
                 <ul>
                     <li>
                         <div class="spunta-verde">
@@ -57,7 +80,7 @@
                         </div>Summit update to mobile storefronts
                     </li>
                 </ul>
-                <li>Upcoming</li>
+                <li>&#9660;<b>Upcoming</b></li>
                 <ul>
                     <li>
                         <div class="spunta-rossa">
@@ -96,6 +119,7 @@
 <div class="spunta-verde">
     <span class="spunta">&#10003</span>
 </div> -->
-<div class="spunta-rossa">
+<!-- <div class="spunta-rossa">
     <span class="spunta-r">&#10007</span>
-</div>
+</div> -->
+<!-- <span class="quadrati bg-blue">Test</span> -->
