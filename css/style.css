@@ -102,3 +102,34 @@ span{
     line-height: 30px;
     text-align: center;
 }
+.quadrati{
+    /* display: block; */
+    /* height: 25px; */
+    background-color: white;
+ /* width: 80px; */
+ /* background-color:  #47adf1; */
+ border-radius: 10px;
+ vertical-align: middle;
+ /* padding: 10px 20px; */
+ /* font-size: 12px; */
+}
+
+
+.bg-purple{
+background-color: #9c72e4;
+}
+.bg-green{
+background-color: #64c0a9;
+}
+.bg-orange{
+background-color: #f29e33;
+}
+.bg-lightgreen{
+background-color: #b0c926;
+}
+.bg-pink{
+background-color: #d863a1;
+}
+.bg-blue{
+background-color:  #47adf1
+}
