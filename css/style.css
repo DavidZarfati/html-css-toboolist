@@ -28,3 +28,30 @@ span{
     line-height: 70px;
     vertical-align: middle;
 }
+.container{
+    width: 60%;
+    background-color: white;
+    margin: 40px auto;
+}
+section{
+    border-bottom: 1px solid lightgray ;
+}
+
+button{
+    padding: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    /* margin: 10px; */
+}
+.task{
+    margin-left: 20px;
+    border-radius: 10%;
+    background-color: #47adf1;
+    color: white;
+    border-color: #47adf1;
+}
+.add-section{
+    color: lightgray;
+    border-radius: 10%;
+    border-color: lightgray;
+}
