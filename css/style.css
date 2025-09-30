@@ -3,6 +3,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    list-style: none;
 }
 
 /* Generics */
@@ -54,4 +55,50 @@ button{
     color: lightgray;
     border-radius: 10%;
     border-color: lightgray;
+}
+ul{
+    padding: 30px;
+}
+li{
+    padding: 10px;
+}
+
+.spunta{
+    height: auto;
+    color: green;
+       width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+}
+.spunta-verde{
+    display: inline-block;
+    border-radius: 50%;
+    /* color: green; */
+    border: 3px solid green;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+}
+span{
+    font-size: 25px;
+}
+.spunta-r{
+    height: auto;
+    color: red;
+       width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+}
+.spunta-rossa{
+    display: inline-block;
+    border-radius: 50%;
+    /* color: green; */
+    border: 3px solid red;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
 }
