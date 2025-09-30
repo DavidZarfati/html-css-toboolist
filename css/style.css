@@ -57,11 +57,11 @@ button{
     border-color: lightgray;
 }
 ul{
-    padding: 30px;
+    padding:0 20px;
 }
-li{
+/* li{
     padding: 10px;
-}
+} */
 
 .spunta{
     height: auto;
@@ -103,7 +103,7 @@ span{
     text-align: center;
 }
 .quadrati{
-    /* display: block; */
+    display: inline;
     /* height: 25px; */
     background-color: white;
  /* width: 80px; */
@@ -111,7 +111,9 @@ span{
  border-radius: 10px;
  vertical-align: middle;
  /* padding: 10px 20px; */
- /* font-size: 12px; */
+ font-size: 12px;
+ padding: 7px 10px;
+ color: white;
 }
 
 
