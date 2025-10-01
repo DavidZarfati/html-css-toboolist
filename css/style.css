@@ -66,9 +66,9 @@ ul{
 .spunta{
     height: auto;
     color: green;
-       width: 30px;
-    height: 30px;
-    line-height: 30px;
+       width: 20px;
+    height: 20px;
+    line-height: 20px;
     text-align: center;
 }
 .spunta-verde{
@@ -76,20 +76,20 @@ ul{
     border-radius: 50%;
     /* color: green; */
     border: 3px solid green;
-    width: 30px;
-    height: 30px;
-    line-height: 30px;
+    width: 20px;
+    height: 20px;
+    line-height: 20px;
     text-align: center;
 }
 span{
-    font-size: 25px;
+    font-size: 15px;
 }
 .spunta-r{
     height: auto;
     color: red;
-       width: 30px;
-    height: 30px;
-    line-height: 30px;
+       width: 20px;
+    height: 20px;
+    line-height: 20px;
     text-align: center;
 }
 .spunta-rossa{
@@ -97,9 +97,9 @@ span{
     border-radius: 50%;
     /* color: green; */
     border: 3px solid red;
-    width: 30px;
-    height: 30px;
-    line-height: 30px;
+    width: 20px;
+    height: 20px;
+    line-height: 20px;
     text-align: center;
 }
 .quadrati{
@@ -134,4 +134,18 @@ background-color: #d863a1;
 }
 .bg-blue{
 background-color:  #47adf1
+}
+
+button:hover{
+    background-color: rgb(255, 0, 0);
+    color: white;
+}
+.homepage{
+    background-color: #47adf1;
+    color: white;
+    border-radius: 10px;
+    border: 1px solid black ;
+}
+.task-adding{
+    color: red;
 }
